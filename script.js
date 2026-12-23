@@ -62,7 +62,7 @@ function search() {
   );
   patternCount.textContent = matches.length;
   if (!matches.length) {
-    showError(`「${enteredCards.join(" → ")}」に一致する配列はありません。`);
+    showError(`「${enteredCards.join(" → ")}」に一致する配列は存在しない可能性があります.<br>直前入力が"TR"の場合番号を「000」に変更するとヒットする可能性があります.`);
     return;
   }
   results.innerHTML = matches.map(renderPattern).join("");
